@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+langchain
+faiss-cpu
+sentence-transformers
+autogen
+groq
+python-dotenv

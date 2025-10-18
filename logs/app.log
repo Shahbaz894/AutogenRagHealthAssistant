@@ -1,0 +1,504 @@
+2025-02-27 22:50:45,958 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 22:50:45,962 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 22:50:46,819 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 22:50:47,643 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 22:50:48,331 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 22:50:48,612 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 22:50:48,877 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 22:50:49,144 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 22:50:49,403 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 22:50:50,442 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 22:50:50,778 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 22:50:51,048 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 22:50:51,063 - data_loader - INFO - data_loader:23 - Processing document: The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND (1).pdf
+2025-02-27 22:50:51,239 - data_loader - DEBUG - data_loader:49 - Generated 125 chunks from batch
+2025-02-27 22:50:51,349 - data_loader - DEBUG - data_loader:49 - Generated 124 chunks from batch
+2025-02-27 22:50:51,401 - data_loader - DEBUG - data_loader:49 - Generated 122 chunks from batch
+2025-02-27 22:50:51,482 - data_loader - DEBUG - data_loader:49 - Generated 120 chunks from batch
+2025-02-27 22:50:51,537 - data_loader - DEBUG - data_loader:49 - Generated 121 chunks from batch
+2025-02-27 22:50:51,608 - data_loader - DEBUG - data_loader:49 - Generated 122 chunks from batch
+2025-02-27 22:50:51,681 - data_loader - DEBUG - data_loader:49 - Generated 121 chunks from batch
+2025-02-27 22:50:51,759 - data_loader - DEBUG - data_loader:49 - Generated 123 chunks from batch
+2025-02-27 22:50:51,844 - data_loader - DEBUG - data_loader:49 - Generated 123 chunks from batch
+2025-02-27 22:50:51,902 - data_loader - DEBUG - data_loader:49 - Generated 125 chunks from batch
+2025-02-27 22:50:51,964 - data_loader - DEBUG - data_loader:49 - Generated 122 chunks from batch
+2025-02-27 22:50:52,013 - data_loader - DEBUG - data_loader:49 - Generated 121 chunks from batch
+2025-02-27 22:50:52,067 - data_loader - DEBUG - data_loader:49 - Generated 126 chunks from batch
+2025-02-27 22:50:52,109 - data_loader - DEBUG - data_loader:49 - Generated 119 chunks from batch
+2025-02-27 22:50:52,151 - data_loader - DEBUG - data_loader:49 - Generated 120 chunks from batch
+2025-02-27 22:50:52,206 - data_loader - DEBUG - data_loader:49 - Generated 121 chunks from batch
+2025-02-27 22:50:52,249 - data_loader - DEBUG - data_loader:49 - Generated 128 chunks from batch
+2025-02-27 22:50:52,296 - data_loader - DEBUG - data_loader:49 - Generated 125 chunks from batch
+2025-02-27 22:50:52,352 - data_loader - DEBUG - data_loader:49 - Generated 123 chunks from batch
+2025-02-27 22:50:52,402 - data_loader - DEBUG - data_loader:49 - Generated 125 chunks from batch
+2025-02-27 22:50:52,451 - data_loader - DEBUG - data_loader:49 - Generated 126 chunks from batch
+2025-02-27 22:50:52,493 - data_loader - DEBUG - data_loader:49 - Generated 120 chunks from batch
+2025-02-27 22:50:52,537 - data_loader - DEBUG - data_loader:49 - Generated 124 chunks from batch
+2025-02-27 22:50:52,595 - data_loader - DEBUG - data_loader:49 - Generated 124 chunks from batch
+2025-02-27 22:50:52,641 - data_loader - DEBUG - data_loader:49 - Generated 123 chunks from batch
+2025-02-27 22:50:52,694 - data_loader - DEBUG - data_loader:49 - Generated 126 chunks from batch
+2025-02-27 22:50:52,757 - data_loader - DEBUG - data_loader:49 - Generated 125 chunks from batch
+2025-02-27 22:50:52,828 - data_loader - DEBUG - data_loader:49 - Generated 126 chunks from batch
+2025-02-27 22:50:52,909 - data_loader - DEBUG - data_loader:49 - Generated 128 chunks from batch
+2025-02-27 22:50:52,984 - data_loader - DEBUG - data_loader:49 - Generated 125 chunks from batch
+2025-02-27 22:50:53,031 - data_loader - DEBUG - data_loader:49 - Generated 90 chunks from batch
+2025-02-27 22:50:53,044 - data_loader - INFO - data_loader:39 - Completed processing The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND (1).pdf
+2025-02-27 22:50:53,046 - embed_store - INFO - embed_store:24 - Creating FAISS index...
+2025-02-27 23:11:25,704 - embed_store - INFO - embed_store:42 - Index saved to E:\AutogenRagHealthAssistant\vector_store
+2025-02-27 23:11:25,706 - api - INFO - api:24 - Initializing Autogen agents...
+2025-02-27 23:11:25,707 - api - ERROR - api:43 - Agent initialization failed: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:11:25,759 - __main__ - ERROR - app:58 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 49, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 19, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 26, in _initialize_agents
+    assistant = AssistantAgent(
+                ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\assistant_agent.py", line 68, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 255, in __init__
+    self._validate_llm_config(llm_config)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 500, in _validate_llm_config
+    self.client = None if self.llm_config is False else OpenAIWrapper(**self.llm_config)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 757, in __init__
+    self._register_default_client(config, openai_config)  # could modify the config
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 901, in _register_default_client
+    client = create_openai_client()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\import_utils.py", line 153, in _call
+    raise ImportError(self.msg)
+ImportError: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:15:59,226 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:15:59,228 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:16:00,066 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:16:00,754 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:16:01,018 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:16:01,692 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:16:02,360 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:16:02,644 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:16:02,898 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:16:03,371 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:16:03,663 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:16:03,925 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:16:03,935 - embed_store - ERROR - embed_store:54 - Index loading failed: The de-serialization relies loading a pickle file. Pickle files can be modified to deliver a malicious payload that results in execution of arbitrary code on your machine.You will need to set `allow_dangerous_deserialization` to `True` to enable deserialization. If you do this, make sure that you trust the source of the data. For example, if you are loading a file that you created, and know that no one else has modified the file, then this is safe to do. Do not set this to `True` if you are loading a file from an untrusted source (e.g., some random site on the internet.).
+2025-02-27 23:16:03,988 - __main__ - ERROR - app:58 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 40, in initialize_system
+    vector_store = vs_manager.load_index(VECTOR_STORE_DIR)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\embed_store.py", line 52, in load_index
+    return FAISS.load_local(index_dir, self.embeddings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\langchain_community\vectorstores\faiss.py", line 1190, in load_local
+    raise ValueError(
+ValueError: The de-serialization relies loading a pickle file. Pickle files can be modified to deliver a malicious payload that results in execution of arbitrary code on your machine.You will need to set `allow_dangerous_deserialization` to `True` to enable deserialization. If you do this, make sure that you trust the source of the data. For example, if you are loading a file that you created, and know that no one else has modified the file, then this is safe to do. Do not set this to `True` if you are loading a file from an untrusted source (e.g., some random site on the internet.).
+2025-02-27 23:21:06,042 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:21:06,049 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:21:06,966 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:21:07,247 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:21:07,946 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:21:08,629 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:21:08,894 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:21:09,159 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:21:09,858 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:21:10,569 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:21:10,897 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:21:11,159 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:21:11,228 - api - INFO - api:25 - Initializing Autogen agents with Groq...
+2025-02-27 23:21:11,230 - api - ERROR - api:44 - Agent initialization failed: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:21:11,284 - __main__ - ERROR - app:58 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 49, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 20, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 27, in _initialize_agents
+    assistant = AssistantAgent(
+                ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\assistant_agent.py", line 68, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 255, in __init__
+    self._validate_llm_config(llm_config)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 500, in _validate_llm_config
+    self.client = None if self.llm_config is False else OpenAIWrapper(**self.llm_config)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 757, in __init__
+    self._register_default_client(config, openai_config)  # could modify the config
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 901, in _register_default_client
+    client = create_openai_client()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\import_utils.py", line 153, in _call
+    raise ImportError(self.msg)
+ImportError: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:28:00,151 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:28:00,158 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:28:00,682 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:28:00,939 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:28:01,201 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:28:01,466 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:28:01,721 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:28:02,013 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:28:02,271 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:28:02,945 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:28:03,296 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:28:03,572 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:28:03,798 - api - INFO - api:28 - Initializing Groq-powered agents
+2025-02-27 23:28:03,800 - api - ERROR - api:46 - Agent initialization failed: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:28:03,853 - __main__ - ERROR - app:56 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 47, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 23, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 30, in _initialize_agents
+    assistant = AssistantAgent(
+                ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\assistant_agent.py", line 68, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 255, in __init__
+    self._validate_llm_config(llm_config)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 500, in _validate_llm_config
+    self.client = None if self.llm_config is False else OpenAIWrapper(**self.llm_config)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 757, in __init__
+    self._register_default_client(config, openai_config)  # could modify the config
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 901, in _register_default_client
+    client = create_openai_client()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\import_utils.py", line 153, in _call
+    raise ImportError(self.msg)
+ImportError: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:28:53,308 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:28:53,313 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:28:54,099 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:28:54,903 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:28:55,164 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:28:55,446 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:28:55,711 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:28:56,874 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:28:57,142 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:28:57,821 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:28:58,177 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:28:59,010 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:28:59,373 - api - INFO - api:28 - Initializing Groq-powered agents
+2025-02-27 23:28:59,377 - api - ERROR - api:46 - Agent initialization failed: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:28:59,429 - __main__ - ERROR - app:56 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 47, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 23, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 30, in _initialize_agents
+    assistant = AssistantAgent(
+                ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\assistant_agent.py", line 68, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 255, in __init__
+    self._validate_llm_config(llm_config)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 500, in _validate_llm_config
+    self.client = None if self.llm_config is False else OpenAIWrapper(**self.llm_config)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 757, in __init__
+    self._register_default_client(config, openai_config)  # could modify the config
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 901, in _register_default_client
+    client = create_openai_client()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\import_utils.py", line 153, in _call
+    raise ImportError(self.msg)
+ImportError: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:29:49,663 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:29:49,668 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:29:50,119 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:29:50,391 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:29:50,658 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:29:50,922 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:29:51,182 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:29:51,440 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:29:51,721 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:29:52,505 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:29:52,823 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:29:53,093 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:29:53,389 - api - INFO - api:28 - Initializing Groq-powered agents
+2025-02-27 23:29:53,391 - api - ERROR - api:46 - Agent initialization failed: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:29:53,443 - __main__ - ERROR - app:56 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 47, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 23, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 30, in _initialize_agents
+    assistant = AssistantAgent(
+                ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\assistant_agent.py", line 68, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 255, in __init__
+    self._validate_llm_config(llm_config)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 500, in _validate_llm_config
+    self.client = None if self.llm_config is False else OpenAIWrapper(**self.llm_config)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 757, in __init__
+    self._register_default_client(config, openai_config)  # could modify the config
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\oai\client.py", line 901, in _register_default_client
+    client = create_openai_client()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\import_utils.py", line 153, in _call
+    raise ImportError(self.msg)
+ImportError: Module 'openai' needed for autogen.oai.client.create_openai_client is missing, please install it using 'pip install ag2[openai]'
+2025-02-27 23:31:07,816 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:31:07,822 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:31:08,664 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:31:08,920 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:31:09,183 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:31:09,457 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:31:09,706 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:31:09,961 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:31:10,223 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:31:10,821 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:31:11,550 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:31:11,809 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:31:12,339 - api - INFO - api:28 - Initializing Groq-powered agents
+2025-02-27 23:31:12,970 - docker.utils.config - DEBUG - config:21 - Trying paths: ['C:\\Users\\shahb\\.docker\\config.json', 'C:\\Users\\shahb\\.dockercfg']
+2025-02-27 23:31:12,970 - docker.utils.config - DEBUG - config:25 - Found file at path: C:\Users\shahb\.docker\config.json
+2025-02-27 23:31:12,983 - docker.auth - DEBUG - auth:170 - Found 'auths' section
+2025-02-27 23:31:12,985 - docker.auth - DEBUG - auth:123 - Auth data for https://index.docker.io/v1/ is absent. Client might be using a credentials store instead.
+2025-02-27 23:31:12,986 - docker.auth - DEBUG - auth:177 - Found 'credsStore' section
+2025-02-27 23:31:12,990 - api - ERROR - api:46 - Agent initialization failed: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:31:13,043 - __main__ - ERROR - app:56 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 47, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 23, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 36, in _initialize_agents
+    user_proxy = UserProxyAgent(
+                 ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\user_proxy_agent.py", line 93, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 337, in __init__
+    check_can_use_docker_or_throw(use_docker)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\code_utils.py", line 323, in check_can_use_docker_or_throw
+    raise RuntimeError(
+RuntimeError: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:34:10,462 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:34:10,467 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:34:11,342 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:34:11,601 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:34:12,293 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:34:13,096 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:34:13,360 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:34:13,668 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:34:14,033 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:34:15,196 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:34:15,516 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:34:16,179 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:34:16,619 - api - INFO - api:28 - Initializing Groq-powered agents
+2025-02-27 23:34:17,394 - docker.utils.config - DEBUG - config:21 - Trying paths: ['C:\\Users\\shahb\\.docker\\config.json', 'C:\\Users\\shahb\\.dockercfg']
+2025-02-27 23:34:17,394 - docker.utils.config - DEBUG - config:25 - Found file at path: C:\Users\shahb\.docker\config.json
+2025-02-27 23:34:17,395 - docker.auth - DEBUG - auth:170 - Found 'auths' section
+2025-02-27 23:34:17,395 - docker.auth - DEBUG - auth:123 - Auth data for https://index.docker.io/v1/ is absent. Client might be using a credentials store instead.
+2025-02-27 23:34:17,396 - docker.auth - DEBUG - auth:177 - Found 'credsStore' section
+2025-02-27 23:34:17,398 - api - ERROR - api:47 - Agent initialization failed: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:34:17,453 - __main__ - ERROR - app:56 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 47, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 23, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 36, in _initialize_agents
+    user_proxy = UserProxyAgent(
+                 ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\user_proxy_agent.py", line 93, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 337, in __init__
+    check_can_use_docker_or_throw(use_docker)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\code_utils.py", line 323, in check_can_use_docker_or_throw
+    raise RuntimeError(
+RuntimeError: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:37:41,349 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:37:41,354 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:37:41,814 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:37:42,076 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:37:42,331 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:37:42,594 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:37:42,877 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:37:43,165 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:37:43,429 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:37:44,254 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:37:44,565 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:37:44,827 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:37:45,363 - api - INFO - api:32 - Initializing Groq-powered agents
+2025-02-27 23:37:45,926 - docker.utils.config - DEBUG - config:21 - Trying paths: ['C:\\Users\\shahb\\.docker\\config.json', 'C:\\Users\\shahb\\.dockercfg']
+2025-02-27 23:37:45,927 - docker.utils.config - DEBUG - config:25 - Found file at path: C:\Users\shahb\.docker\config.json
+2025-02-27 23:37:45,928 - docker.auth - DEBUG - auth:170 - Found 'auths' section
+2025-02-27 23:37:45,928 - docker.auth - DEBUG - auth:123 - Auth data for https://index.docker.io/v1/ is absent. Client might be using a credentials store instead.
+2025-02-27 23:37:45,929 - docker.auth - DEBUG - auth:177 - Found 'credsStore' section
+2025-02-27 23:37:45,930 - api - ERROR - api:51 - Agent initialization failed: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:37:45,984 - __main__ - ERROR - app:56 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 47, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 27, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 40, in _initialize_agents
+    user_proxy = UserProxyAgent(
+                 ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\user_proxy_agent.py", line 93, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 337, in __init__
+    check_can_use_docker_or_throw(use_docker)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\code_utils.py", line 323, in check_can_use_docker_or_throw
+    raise RuntimeError(
+RuntimeError: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:38:57,679 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:38:57,683 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:38:58,166 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:38:58,832 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:38:59,089 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:38:59,349 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:38:59,665 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:39:00,044 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:39:00,319 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:39:00,955 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:39:01,254 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:39:01,521 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:39:01,701 - api - INFO - api:32 - Initializing Groq-powered agents
+2025-02-27 23:39:02,087 - docker.utils.config - DEBUG - config:21 - Trying paths: ['C:\\Users\\shahb\\.docker\\config.json', 'C:\\Users\\shahb\\.dockercfg']
+2025-02-27 23:39:02,087 - docker.utils.config - DEBUG - config:25 - Found file at path: C:\Users\shahb\.docker\config.json
+2025-02-27 23:39:02,088 - docker.auth - DEBUG - auth:170 - Found 'auths' section
+2025-02-27 23:39:02,088 - docker.auth - DEBUG - auth:123 - Auth data for https://index.docker.io/v1/ is absent. Client might be using a credentials store instead.
+2025-02-27 23:39:02,088 - docker.auth - DEBUG - auth:177 - Found 'credsStore' section
+2025-02-27 23:39:02,089 - api - ERROR - api:51 - Agent initialization failed: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:39:02,142 - __main__ - ERROR - app:56 - System initialization failed
+Traceback (most recent call last):
+  File "E:\AutogenRagHealthAssistant\app.py", line 47, in initialize_system
+    qa_system = QASystem(vector_store, GROQ_API_KEY)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 27, in __init__
+    self.agents = self._initialize_agents()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\api.py", line 40, in _initialize_agents
+    user_proxy = UserProxyAgent(
+                 ^^^^^^^^^^^^^^^
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\user_proxy_agent.py", line 93, in __init__
+    super().__init__(
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\agentchat\conversable_agent.py", line 337, in __init__
+    check_can_use_docker_or_throw(use_docker)
+  File "E:\AutogenRagHealthAssistant\venv\Lib\site-packages\autogen\code_utils.py", line 323, in check_can_use_docker_or_throw
+    raise RuntimeError(
+RuntimeError: Code execution is set to be run in docker (default behaviour) but docker is not running.
+The options available are:
+- Make sure docker is running (advised approach for code execution)
+- Set "use_docker": False in code_execution_config
+- Set AUTOGEN_USE_DOCKER to "0/False/no" in your environment variables
+2025-02-27 23:40:46,776 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:40:46,782 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:40:47,237 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:40:47,503 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:40:48,165 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:40:48,858 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:40:49,140 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:40:49,395 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:40:50,054 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:40:50,763 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:40:51,070 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:40:51,393 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:40:51,971 - api - INFO - api:32 - Initializing Groq-powered agents
+2025-02-27 23:40:52,381 - docker.utils.config - DEBUG - config:21 - Trying paths: ['C:\\Users\\shahb\\.docker\\config.json', 'C:\\Users\\shahb\\.dockercfg']
+2025-02-27 23:40:52,382 - docker.utils.config - DEBUG - config:25 - Found file at path: C:\Users\shahb\.docker\config.json
+2025-02-27 23:40:52,382 - docker.auth - DEBUG - auth:170 - Found 'auths' section
+2025-02-27 23:40:52,383 - docker.auth - DEBUG - auth:123 - Auth data for https://index.docker.io/v1/ is absent. Client might be using a credentials store instead.
+2025-02-27 23:40:52,383 - docker.auth - DEBUG - auth:177 - Found 'credsStore' section
+2025-02-27 23:40:52,393 - urllib3.connectionpool - DEBUG - connectionpool:544 - http://localhost:None "GET /version HTTP/1.1" 200 None
+2025-02-27 23:40:52,396 - urllib3.connectionpool - DEBUG - connectionpool:544 - http://localhost:None "GET /v1.47/_ping HTTP/1.1" 200 None
+2025-02-27 23:48:07,104 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:48:07,109 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:48:07,969 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:48:08,635 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:48:08,899 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:48:09,164 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:48:09,423 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:48:10,164 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:48:10,829 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:48:11,269 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:48:11,568 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:48:11,834 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:48:12,005 - api - INFO - api:30 - Initializing Groq-powered agents
+2025-02-27 23:48:12,376 - docker.utils.config - DEBUG - config:21 - Trying paths: ['C:\\Users\\shahb\\.docker\\config.json', 'C:\\Users\\shahb\\.dockercfg']
+2025-02-27 23:48:12,376 - docker.utils.config - DEBUG - config:25 - Found file at path: C:\Users\shahb\.docker\config.json
+2025-02-27 23:48:12,377 - docker.auth - DEBUG - auth:170 - Found 'auths' section
+2025-02-27 23:48:12,377 - docker.auth - DEBUG - auth:123 - Auth data for https://index.docker.io/v1/ is absent. Client might be using a credentials store instead.
+2025-02-27 23:48:12,378 - docker.auth - DEBUG - auth:177 - Found 'credsStore' section
+2025-02-27 23:48:12,382 - urllib3.connectionpool - DEBUG - connectionpool:544 - http://localhost:None "GET /version HTTP/1.1" 200 863
+2025-02-27 23:48:12,396 - urllib3.connectionpool - DEBUG - connectionpool:544 - http://localhost:None "GET /v1.47/_ping HTTP/1.1" 200 None
+2025-02-27 23:51:02,133 - sentence_transformers.SentenceTransformer - INFO - SentenceTransformer:218 - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-02-27 23:51:02,139 - urllib3.connectionpool - DEBUG - connectionpool:1049 - Starting new HTTPS connection (1): huggingface.co:443
+2025-02-27 23:51:02,996 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:51:03,657 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 401 0
+2025-02-27 23:51:03,916 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/README.md HTTP/1.1" 401 0
+2025-02-27 23:51:04,571 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/modules.json HTTP/1.1" 401 0
+2025-02-27 23:51:05,231 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 401 0
+2025-02-27 23:51:05,487 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/adapter_config.json HTTP/1.1" 401 0
+2025-02-27 23:51:05,748 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/config.json HTTP/1.1" 401 0
+2025-02-27 23:51:06,553 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "HEAD /sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer_config.json HTTP/1.1" 401 0
+2025-02-27 23:51:06,913 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2/revision/main HTTP/1.1" 401 55
+2025-02-27 23:51:07,183 - urllib3.connectionpool - DEBUG - connectionpool:544 - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-mpnet-base-v2 HTTP/1.1" 401 55
+2025-02-27 23:51:07,804 - api - INFO - api:30 - Initializing Groq-powered agents
+2025-02-27 23:51:08,433 - docker.utils.config - DEBUG - config:21 - Trying paths: ['C:\\Users\\shahb\\.docker\\config.json', 'C:\\Users\\shahb\\.dockercfg']
+2025-02-27 23:51:08,434 - docker.utils.config - DEBUG - config:25 - Found file at path: C:\Users\shahb\.docker\config.json
+2025-02-27 23:51:08,434 - docker.auth - DEBUG - auth:170 - Found 'auths' section
+2025-02-27 23:51:08,435 - docker.auth - DEBUG - auth:123 - Auth data for https://index.docker.io/v1/ is absent. Client might be using a credentials store instead.
+2025-02-27 23:51:08,436 - docker.auth - DEBUG - auth:177 - Found 'credsStore' section
+2025-02-27 23:51:08,498 - urllib3.connectionpool - DEBUG - connectionpool:544 - http://localhost:None "GET /version HTTP/1.1" 200 None
+2025-02-27 23:51:08,504 - urllib3.connectionpool - DEBUG - connectionpool:544 - http://localhost:None "GET /v1.47/_ping HTTP/1.1" 200 None
